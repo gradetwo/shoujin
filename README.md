@@ -44,3 +44,5 @@ h1   { font-family: 'Xuanhe Shoujin', serif; font-weight: 700; }
 - **漢字與中文標點**：Arphic Public License (1999)（基於 Make Me a Hanzi 筆畫骨架構建）
 - **西文、數字與符號**：Bitstream Vera / Public Domain（基於 DejaVu Serif，無 SIL OFL 1.1 混用）
 - **腳本與網頁代碼**：MIT License
+
+> **协议一句话**：汉字 Arphic PL 1999，西文 DejaVu Serif（Bitstream Vera 条款）。嵌入 app 免授权，商用亦可，保留 LICENSE 与版权声明即可。改字体再分发，须同协议开放并注明改动。只用不改，你的 app 代码协议不受影响。

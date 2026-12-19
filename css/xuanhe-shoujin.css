@@ -1,0 +1,51 @@
+/* Xuanhe Shoujin (宣和瘦金) V27.0 — 5-Cut Webfont Stylesheet */
+@font-face {
+  font-family: 'Xuanhe Shoujin';
+  src: url('../fonts/woff2/XuanheShoujin-Light.woff2') format('woff2');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Xuanhe Shoujin';
+  src: url('../fonts/woff2/XuanheShoujin-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Xuanhe Shoujin';
+  src: url('../fonts/woff2/XuanheShoujin-Medium.woff2') format('woff2');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Xuanhe Shoujin';
+  src: url('../fonts/woff2/XuanheShoujin-Bold.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Xuanhe Shoujin Text';
+  src: url('../fonts/woff2/XuanheShoujin-Text.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+.xhsj-display {
+  font-family: 'Xuanhe Shoujin', serif;
+  font-feature-settings: "calt" 1, "kern" 1, "palt" 1;
+}
+.xhsj-text {
+  font-family: 'Xuanhe Shoujin Text', 'Xuanhe Shoujin', serif;
+  font-feature-settings: "calt" 1, "kern" 1, "palt" 1;
+}
+.xhsj-nongfang { font-feature-settings: "calt" 1, "ss01" 1, "kern" 1; }
+.xhsj-tabular  { font-feature-settings: "tnum" 1; font-variant-numeric: tabular-nums; }
+.xhsj-vertical {
+  writing-mode: vertical-rl;
+  font-feature-settings: "vert" 1, "vpal" 1, "calt" 1;
+}

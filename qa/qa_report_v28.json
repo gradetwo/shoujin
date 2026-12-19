@@ -1,0 +1,46 @@
+{
+  "version": "28.000",
+  "total_glyphs": 54440,
+  "cuts": {
+    "Light": {
+      "glyph_count": 10888,
+      "calt_count": 421,
+      "ss01_count": 421,
+      "ttf_mb": 19.83,
+      "woff2_mb": 5.71,
+      "defects": 0
+    },
+    "Regular": {
+      "glyph_count": 10888,
+      "calt_count": 421,
+      "ss01_count": 421,
+      "ttf_mb": 19.93,
+      "woff2_mb": 5.83,
+      "defects": 0
+    },
+    "Text": {
+      "glyph_count": 10888,
+      "calt_count": 421,
+      "ss01_count": 421,
+      "ttf_mb": 20.1,
+      "woff2_mb": 5.8,
+      "defects": 0
+    },
+    "Medium": {
+      "glyph_count": 10888,
+      "calt_count": 421,
+      "ss01_count": 421,
+      "ttf_mb": 19.93,
+      "woff2_mb": 5.88,
+      "defects": 0
+    },
+    "Bold": {
+      "glyph_count": 10888,
+      "calt_count": 421,
+      "ss01_count": 421,
+      "ttf_mb": 19.86,
+      "woff2_mb": 5.92,
+      "defects": 0
+    }
+  }
+}

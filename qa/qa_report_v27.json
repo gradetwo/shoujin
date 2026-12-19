@@ -1,0 +1,136 @@
+{
+  "version": "27.000",
+  "total_glyphs": 52410,
+  "charset": {
+    "unique_cjk_bmp": 9834,
+    "gb2312_all": "6763/6763 (100.0%)",
+    "big5_level1": "5401/5401 (100.0%)"
+  },
+  "cuts": {
+    "Light": {
+      "glyph_count": 10482,
+      "ttf_mb": 19.12,
+      "woff2_mb": 5.56,
+      "empty_cjk": 0,
+      "y_outliers": 0,
+      "vmtx_mismatches": 0,
+      "vhea_reserved_zero": true,
+      "tnum_520u": true,
+      "latin_filled_holes": [],
+      "gsub_features": [
+        "calt",
+        "ss01",
+        "tnum",
+        "vert",
+        "vrt2"
+      ],
+      "gpos_features": [
+        "halt",
+        "kern",
+        "palt",
+        "vhal",
+        "vpal"
+      ]
+    },
+    "Regular": {
+      "glyph_count": 10482,
+      "ttf_mb": 19.21,
+      "woff2_mb": 5.68,
+      "empty_cjk": 0,
+      "y_outliers": 0,
+      "vmtx_mismatches": 0,
+      "vhea_reserved_zero": true,
+      "tnum_520u": true,
+      "latin_filled_holes": [],
+      "gsub_features": [
+        "calt",
+        "ss01",
+        "tnum",
+        "vert",
+        "vrt2"
+      ],
+      "gpos_features": [
+        "halt",
+        "kern",
+        "palt",
+        "vhal",
+        "vpal"
+      ]
+    },
+    "Text": {
+      "glyph_count": 10482,
+      "ttf_mb": 19.37,
+      "woff2_mb": 5.65,
+      "empty_cjk": 0,
+      "y_outliers": 0,
+      "vmtx_mismatches": 0,
+      "vhea_reserved_zero": true,
+      "tnum_520u": true,
+      "latin_filled_holes": [],
+      "gsub_features": [
+        "calt",
+        "ss01",
+        "tnum",
+        "vert",
+        "vrt2"
+      ],
+      "gpos_features": [
+        "halt",
+        "kern",
+        "palt",
+        "vhal",
+        "vpal"
+      ]
+    },
+    "Medium": {
+      "glyph_count": 10482,
+      "ttf_mb": 19.2,
+      "woff2_mb": 5.73,
+      "empty_cjk": 0,
+      "y_outliers": 0,
+      "vmtx_mismatches": 0,
+      "vhea_reserved_zero": true,
+      "tnum_520u": true,
+      "latin_filled_holes": [],
+      "gsub_features": [
+        "calt",
+        "ss01",
+        "tnum",
+        "vert",
+        "vrt2"
+      ],
+      "gpos_features": [
+        "halt",
+        "kern",
+        "palt",
+        "vhal",
+        "vpal"
+      ]
+    },
+    "Bold": {
+      "glyph_count": 10482,
+      "ttf_mb": 19.14,
+      "woff2_mb": 5.77,
+      "empty_cjk": 0,
+      "y_outliers": 0,
+      "vmtx_mismatches": 0,
+      "vhea_reserved_zero": true,
+      "tnum_520u": true,
+      "latin_filled_holes": [],
+      "gsub_features": [
+        "calt",
+        "ss01",
+        "tnum",
+        "vert",
+        "vrt2"
+      ],
+      "gpos_features": [
+        "halt",
+        "kern",
+        "palt",
+        "vhal",
+        "vpal"
+      ]
+    }
+  }
+}

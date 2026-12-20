@@ -49,3 +49,12 @@
   writing-mode: vertical-rl;
   font-feature-settings: "vert" 1, "vpal" 1, "calt" 1;
 }
+
+@font-face {
+  font-family: "XuanheShoujinDisplay";
+  src: url("../fonts/woff2/XuanheShoujin-Display.woff2") format("woff2"),
+       url("../fonts/ttf/XuanheShoujin-Display.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}

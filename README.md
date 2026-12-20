@@ -1,9 +1,9 @@
-# 宣和瘦金 · Xuanhe Shoujin (V28.0)
+# 宣和瘦金 · Xuanhe Shoujin (V28.1)
 
 > 宋徽宗趙佶瘦金體統一骨架五字重開源中文字庫 — **「骨力為魂，鋒芒為形，氣韻為神」**  
 > 在線試打與展示站：**https://shoujin.wangda.today**
 
-![宣和瘦金 V28.0 雙標滿貫樣張](specimens/Xuanhe_Shoujin_V27_DualStandard_100pct.png)
+![宣和瘦金 V28.1 雙標滿貫樣張](specimens/Xuanhe_Shoujin_V27_DualStandard_100pct.png)
 
 ## 字重體系與光學規格（共 54,440 字形）
 
@@ -44,5 +44,11 @@ h1   { font-family: 'Xuanhe Shoujin', serif; font-weight: 700; }
 - **漢字與中文標點**：Arphic Public License (1999)（基於 Make Me a Hanzi 筆畫骨架構建）
 - **西文、數字與符號**：Bitstream Vera / Public Domain（基於 DejaVu Serif，無 SIL OFL 1.1 混用）
 - **腳本與網頁代碼**：MIT License
+**协议一句话**：汉字 Arphic PL 1999，西文 DejaVu Serif（Bitstream Vera 条款）。嵌入 app 免授权，商用亦可，保留 LICENSE 与版权声明即可。改字体再分发，须同协议开放并注明改动。只用不改，你的 app 代码协议不受影响。
 
-> **协议一句话**：汉字 Arphic PL 1999，西文 DejaVu Serif（Bitstream Vera 条款）。嵌入 app 免授权，商用亦可，保留 LICENSE 与版权声明即可。改字体再分发，须同协议开放并注明改动。只用不改，你的 app 代码协议不受影响。
+## V28.1 更新说明
+
+- **长捺 / 平捺平出锋重构**：彻底区分长捺/平捺与反捺点，按实后水平向右拉出锐利燕尾出锋，消除顿头反捺感。
+- **横画与锋芒细节升级**：所有长、短横画均恢复 42°–45° 斜切起笔与回锋顿笔，增强中段细劲提按微拱；同步锐化撇尾与悬针竖。
+- **光学字面均衡与补字**：优化独体疏朗字与密笔画字的视觉字面平衡（45 字诗词样本视觉面积变异系数降至 2.20%），补齐简体「秾」（U+79FE）。
+- **双路线光学架构**：原有 5 档（Light / Text / Regular / Medium / Bold）定调为《瑞鹤图》题跋 /《千字文》小字精雅风；新增第 6 档 **`XuanheShoujin-Display`（600 大字版）**，专攻《秾芳诗帖》大字雄劲展陈。

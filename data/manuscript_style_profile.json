@@ -1,0 +1,856 @@
+{
+  "source_glyph_count": 88,
+  "categories": {
+    "box": {
+      "count": 3,
+      "chars": "丹白月",
+      "ar_mean": 0.658,
+      "ar_median": 0.685,
+      "taper_mean": 0.855,
+      "y_com_mean": 0.479,
+      "ink_ratio_mean": 0.216
+    },
+    "enclosed": {
+      "count": 3,
+      "chars": "君太在",
+      "ar_mean": 0.965,
+      "ar_median": 1.012,
+      "taper_mean": 1.05,
+      "y_com_mean": 0.474,
+      "ink_ratio_mean": 0.153
+    },
+    "lr": {
+      "count": 40,
+      "chars": "殊柯嫩紅拂醉敷縷浴絳河鑑和鳴對枝理錦成化勝吟繞清故琢勁拒鷄作行踏酒物帖飄雄特以詩",
+      "ar_mean": 1.053,
+      "ar_median": 1.046,
+      "taper_mean": 0.977,
+      "y_com_mean": 0.465,
+      "ink_ratio_mean": 0.182
+    },
+    "single": {
+      "count": 12,
+      "chars": "共幾重玉寶東峩鷖乘身一也",
+      "ar_mean": 1.422,
+      "ar_median": 1.039,
+      "taper_mean": 1.257,
+      "y_com_mean": 0.476,
+      "ink_ratio_mean": 0.185
+    },
+    "tb": {
+      "count": 28,
+      "chars": "異品翠金荷春羅疊雲縈鸞舞窠前歲香霜冠嘗書興家不覺兩忘字畫",
+      "ar_mean": 0.977,
+      "ar_median": 0.953,
+      "taper_mean": 1.071,
+      "y_com_mean": 0.464,
+      "ink_ratio_mean": 0.175
+    },
+    "zouzhi": {
+      "count": 2,
+      "chars": "連造",
+      "ar_mean": 1.047,
+      "ar_median": 1.047,
+      "taper_mean": 1.264,
+      "y_com_mean": 0.513,
+      "ink_ratio_mean": 0.162
+    }
+  },
+  "lr_left_ratio_mean": 0.346,
+  "lr_left_lift": -0.008,
+  "tb_top_ratio_mean": 0.421,
+  "glyphs": {
+    "異": {
+      "cat": "tb",
+      "ids": "⿱田共",
+      "radical": "田",
+      "ar": 1.414,
+      "taper": 2.106,
+      "y_com": 0.456,
+      "ink_ratio": 0.17
+    },
+    "品": {
+      "cat": "tb",
+      "ids": "⿱口⿰口口",
+      "radical": "口",
+      "ar": 1.056,
+      "taper": 1.839,
+      "y_com": 0.541,
+      "ink_ratio": 0.299
+    },
+    "殊": {
+      "cat": "lr",
+      "ids": "⿰歹朱",
+      "radical": "歹",
+      "ar": 0.888,
+      "taper": 1.0,
+      "y_com": 0.467,
+      "ink_ratio": 0.204
+    },
+    "共": {
+      "cat": "single",
+      "ids": "⿳廾一八",
+      "radical": "八",
+      "ar": 1.517,
+      "taper": 1.319,
+      "y_com": 0.451,
+      "ink_ratio": 0.161
+    },
+    "翠": {
+      "cat": "tb",
+      "ids": "⿱羽卒",
+      "radical": "羽",
+      "ar": 0.848,
+      "taper": 1.254,
+      "y_com": 0.352,
+      "ink_ratio": 0.175
+    },
+    "柯": {
+      "cat": "lr",
+      "ids": "⿰木可",
+      "radical": "木",
+      "ar": 1.034,
+      "taper": 0.609,
+      "y_com": 0.466,
+      "ink_ratio": 0.134
+    },
+    "嫩": {
+      "cat": "lr",
+      "ids": "⿰女敕",
+      "radical": "女",
+      "ar": 1.182,
+      "taper": 1.216,
+      "y_com": 0.491,
+      "ink_ratio": 0.195
+    },
+    "紅": {
+      "cat": "lr",
+      "ids": "⿰糹工",
+      "radical": "糹",
+      "ar": 1.058,
+      "taper": 1.043,
+      "y_com": 0.503,
+      "ink_ratio": 0.225
+    },
+    "拂": {
+      "cat": "lr",
+      "ids": "⿰扌弗",
+      "radical": "扌",
+      "ar": 0.869,
+      "taper": 0.94,
+      "y_com": 0.461,
+      "ink_ratio": 0.187
+    },
+    "醉": {
+      "cat": "lr",
+      "ids": "⿰酉卒",
+      "radical": "酉",
+      "ar": 0.87,
+      "taper": 0.637,
+      "y_com": 0.409,
+      "ink_ratio": 0.195
+    },
+    "金": {
+      "cat": "tb",
+      "ids": "⿱人⿻王丷",
+      "radical": "金",
+      "ar": 1.133,
+      "taper": 1.027,
+      "y_com": 0.623,
+      "ink_ratio": 0.147
+    },
+    "荷": {
+      "cat": "tb",
+      "ids": "⿱艹何",
+      "radical": "艹",
+      "ar": 0.828,
+      "taper": 0.827,
+      "y_com": 0.423,
+      "ink_ratio": 0.144
+    },
+    "春": {
+      "cat": "tb",
+      "ids": "⿱？日",
+      "radical": "日",
+      "ar": 0.911,
+      "taper": 1.745,
+      "y_com": 0.528,
+      "ink_ratio": 0.21
+    },
+    "羅": {
+      "cat": "tb",
+      "ids": "⿱罒維",
+      "radical": "罒",
+      "ar": 0.731,
+      "taper": 0.853,
+      "y_com": 0.36,
+      "ink_ratio": 0.271
+    },
+    "幾": {
+      "cat": "single",
+      "ids": "⿻⿰幺幺戍",
+      "radical": "幺",
+      "ar": 0.977,
+      "taper": 1.164,
+      "y_com": 0.464,
+      "ink_ratio": 0.246
+    },
+    "疊": {
+      "cat": "tb",
+      "ids": "⿱畾冝",
+      "radical": "田",
+      "ar": 0.802,
+      "taper": 1.15,
+      "y_com": 0.45,
+      "ink_ratio": 0.279
+    },
+    "敷": {
+      "cat": "lr",
+      "ids": "⿰旉攵",
+      "radical": "攵",
+      "ar": 1.122,
+      "taper": 1.055,
+      "y_com": 0.514,
+      "ink_ratio": 0.268
+    },
+    "丹": {
+      "cat": "box",
+      "ids": "⿻冂亠",
+      "radical": "丶",
+      "ar": 0.843,
+      "taper": 0.443,
+      "y_com": 0.435,
+      "ink_ratio": 0.141
+    },
+    "雲": {
+      "cat": "tb",
+      "ids": "⿱雨云",
+      "radical": "雨",
+      "ar": 1.08,
+      "taper": 1.013,
+      "y_com": 0.483,
+      "ink_ratio": 0.199
+    },
+    "縷": {
+      "cat": "lr",
+      "ids": "⿰糹婁",
+      "radical": "糹",
+      "ar": 0.988,
+      "taper": 1.11,
+      "y_com": 0.422,
+      "ink_ratio": 0.265
+    },
+    "重": {
+      "cat": "single",
+      "ids": "⿻千里",
+      "radical": "里",
+      "ar": 1.343,
+      "taper": 0.436,
+      "y_com": 0.493,
+      "ink_ratio": 0.195
+    },
+    "縈": {
+      "cat": "tb",
+      "ids": "⿱⿱炏冖糸",
+      "radical": "糸",
+      "ar": 0.804,
+      "taper": 1.014,
+      "y_com": 0.479,
+      "ink_ratio": 0.209
+    },
+    "浴": {
+      "cat": "lr",
+      "ids": "⿰氵谷",
+      "radical": "氵",
+      "ar": 1.19,
+      "taper": 1.169,
+      "y_com": 0.525,
+      "ink_ratio": 0.14
+    },
+    "絳": {
+      "cat": "lr",
+      "ids": "⿰糹夅",
+      "radical": "糹",
+      "ar": 0.887,
+      "taper": 0.488,
+      "y_com": 0.378,
+      "ink_ratio": 0.164
+    },
+    "河": {
+      "cat": "lr",
+      "ids": "⿰氵可",
+      "radical": "氵",
+      "ar": 1.068,
+      "taper": 0.596,
+      "y_com": 0.415,
+      "ink_ratio": 0.126
+    },
+    "玉": {
+      "cat": "single",
+      "ids": "⿻王丶",
+      "radical": "玉",
+      "ar": 1.25,
+      "taper": 0.952,
+      "y_com": 0.532,
+      "ink_ratio": 0.28
+    },
+    "鑑": {
+      "cat": "lr",
+      "ids": "⿰釒監",
+      "radical": "釒",
+      "ar": 1.136,
+      "taper": 1.278,
+      "y_com": 0.525,
+      "ink_ratio": 0.257
+    },
+    "和": {
+      "cat": "lr",
+      "ids": "⿰禾口",
+      "radical": "口",
+      "ar": 1.132,
+      "taper": 1.0,
+      "y_com": 0.466,
+      "ink_ratio": 0.177
+    },
+    "鳴": {
+      "cat": "lr",
+      "ids": "⿰口鳥",
+      "radical": "鳥",
+      "ar": 0.933,
+      "taper": 0.943,
+      "y_com": 0.49,
+      "ink_ratio": 0.25
+    },
+    "鸞": {
+      "cat": "tb",
+      "ids": "⿱䜌鳥",
+      "radical": "鳥",
+      "ar": 0.8,
+      "taper": 0.803,
+      "y_com": 0.446,
+      "ink_ratio": 0.25
+    },
+    "對": {
+      "cat": "lr",
+      "ids": "⿰⿱业羊寸",
+      "radical": "寸",
+      "ar": 0.844,
+      "taper": 0.654,
+      "y_com": 0.443,
+      "ink_ratio": 0.224
+    },
+    "舞": {
+      "cat": "tb",
+      "ids": "⿱無舛",
+      "radical": "舛",
+      "ar": 0.951,
+      "taper": 0.52,
+      "y_com": 0.388,
+      "ink_ratio": 0.149
+    },
+    "寶": {
+      "cat": "single",
+      "ids": "⿳宀珤貝",
+      "radical": "宀",
+      "ar": 0.67,
+      "taper": 0.836,
+      "y_com": 0.411,
+      "ink_ratio": 0.244
+    },
+    "枝": {
+      "cat": "lr",
+      "ids": "⿰木支",
+      "radical": "木",
+      "ar": 1.182,
+      "taper": 0.956,
+      "y_com": 0.476,
+      "ink_ratio": 0.154
+    },
+    "連": {
+      "cat": "zouzhi",
+      "ids": "⿺辶車",
+      "radical": "辶",
+      "ar": 0.968,
+      "taper": 1.3,
+      "y_com": 0.524,
+      "ink_ratio": 0.157
+    },
+    "理": {
+      "cat": "lr",
+      "ids": "⿰王里",
+      "radical": "王",
+      "ar": 1.169,
+      "taper": 0.934,
+      "y_com": 0.375,
+      "ink_ratio": 0.3
+    },
+    "錦": {
+      "cat": "lr",
+      "ids": "⿰釒帛",
+      "radical": "釒",
+      "ar": 1.06,
+      "taper": 1.333,
+      "y_com": 0.448,
+      "ink_ratio": 0.177
+    },
+    "成": {
+      "cat": "lr",
+      "ids": "⿰丁戈",
+      "radical": "戈",
+      "ar": 0.845,
+      "taper": 1.188,
+      "y_com": 0.507,
+      "ink_ratio": 0.131
+    },
+    "窠": {
+      "cat": "tb",
+      "ids": "⿱穴果",
+      "radical": "穴",
+      "ar": 0.839,
+      "taper": 1.183,
+      "y_com": 0.451,
+      "ink_ratio": 0.208
+    },
+    "東": {
+      "cat": "single",
+      "ids": "⿻木日",
+      "radical": "木",
+      "ar": 0.737,
+      "taper": 1.25,
+      "y_com": 0.453,
+      "ink_ratio": 0.173
+    },
+    "君": {
+      "cat": "enclosed",
+      "ids": "⿸尹口",
+      "radical": "口",
+      "ar": 1.082,
+      "taper": 0.671,
+      "y_com": 0.421,
+      "ink_ratio": 0.211
+    },
+    "造": {
+      "cat": "zouzhi",
+      "ids": "⿺辶告",
+      "radical": "辶",
+      "ar": 1.125,
+      "taper": 1.229,
+      "y_com": 0.503,
+      "ink_ratio": 0.168
+    },
+    "化": {
+      "cat": "lr",
+      "ids": "⿰亻匕",
+      "radical": "匕",
+      "ar": 1.328,
+      "taper": 1.518,
+      "y_com": 0.43,
+      "ink_ratio": 0.123
+    },
+    "勝": {
+      "cat": "lr",
+      "ids": "⿰月劵",
+      "radical": "力",
+      "ar": 0.964,
+      "taper": 1.08,
+      "y_com": 0.486,
+      "ink_ratio": 0.225
+    },
+    "前": {
+      "cat": "tb",
+      "ids": "⿱⿱丷一刖",
+      "radical": "刂",
+      "ar": 0.969,
+      "taper": 0.495,
+      "y_com": 0.422,
+      "ink_ratio": 0.129
+    },
+    "歲": {
+      "cat": "tb",
+      "ids": "⿱止⿵戊？",
+      "radical": "止",
+      "ar": 0.815,
+      "taper": 1.172,
+      "y_com": 0.405,
+      "ink_ratio": 0.169
+    },
+    "吟": {
+      "cat": "lr",
+      "ids": "⿰口今",
+      "radical": "口",
+      "ar": 1.232,
+      "taper": 1.258,
+      "y_com": 0.509,
+      "ink_ratio": 0.131
+    },
+    "繞": {
+      "cat": "lr",
+      "ids": "⿰糹堯",
+      "radical": "糹",
+      "ar": 0.986,
+      "taper": 0.833,
+      "y_com": 0.418,
+      "ink_ratio": 0.247
+    },
+    "清": {
+      "cat": "lr",
+      "ids": "⿰氵青",
+      "radical": "氵",
+      "ar": 0.886,
+      "taper": 0.628,
+      "y_com": 0.43,
+      "ink_ratio": 0.137
+    },
+    "香": {
+      "cat": "tb",
+      "ids": "⿱禾日",
+      "radical": "香",
+      "ar": 0.9,
+      "taper": 0.5,
+      "y_com": 0.484,
+      "ink_ratio": 0.173
+    },
+    "故": {
+      "cat": "lr",
+      "ids": "⿰古攵",
+      "radical": "攵",
+      "ar": 1.233,
+      "taper": 0.767,
+      "y_com": 0.502,
+      "ink_ratio": 0.16
+    },
+    "琢": {
+      "cat": "lr",
+      "ids": "⿰王豖",
+      "radical": "王",
+      "ar": 1.078,
+      "taper": 1.053,
+      "y_com": 0.46,
+      "ink_ratio": 0.206
+    },
+    "勁": {
+      "cat": "lr",
+      "ids": "⿰巠力",
+      "radical": "力",
+      "ar": 1.164,
+      "taper": 0.941,
+      "y_com": 0.559,
+      "ink_ratio": 0.263
+    },
+    "拒": {
+      "cat": "lr",
+      "ids": "⿰扌巨",
+      "radical": "扌",
+      "ar": 1.066,
+      "taper": 1.066,
+      "y_com": 0.488,
+      "ink_ratio": 0.159
+    },
+    "霜": {
+      "cat": "tb",
+      "ids": "⿱雨相",
+      "radical": "雨",
+      "ar": 0.933,
+      "taper": 0.803,
+      "y_com": 0.468,
+      "ink_ratio": 0.161
+    },
+    "峩": {
+      "cat": "single",
+      "ids": "",
+      "radical": "",
+      "ar": 0.813,
+      "taper": 1.016,
+      "y_com": 0.47,
+      "ink_ratio": 0.192
+    },
+    "冠": {
+      "cat": "tb",
+      "ids": "⿱冖⿺元寸",
+      "radical": "冖",
+      "ar": 1.012,
+      "taper": 1.246,
+      "y_com": 0.498,
+      "ink_ratio": 0.146
+    },
+    "鷄": {
+      "cat": "lr",
+      "ids": "⿰奚鳥",
+      "radical": "鳥",
+      "ar": 1.188,
+      "taper": 1.038,
+      "y_com": 0.42,
+      "ink_ratio": 0.203
+    },
+    "鷖": {
+      "cat": "single",
+      "ids": "",
+      "radical": "",
+      "ar": 0.875,
+      "taper": 0.958,
+      "y_com": 0.481,
+      "ink_ratio": 0.164
+    },
+    "太": {
+      "cat": "enclosed",
+      "ids": "⿵大丶",
+      "radical": "大",
+      "ar": 1.012,
+      "taper": 1.246,
+      "y_com": 0.544,
+      "ink_ratio": 0.132
+    },
+    "白": {
+      "cat": "box",
+      "ids": "⿻？日",
+      "radical": "白",
+      "ar": 0.685,
+      "taper": 0.892,
+      "y_com": 0.526,
+      "ink_ratio": 0.272
+    },
+    "嘗": {
+      "cat": "tb",
+      "ids": "⿱尚旨",
+      "radical": "口",
+      "ar": 0.915,
+      "taper": 0.892,
+      "y_com": 0.521,
+      "ink_ratio": 0.182
+    },
+    "作": {
+      "cat": "lr",
+      "ids": "⿰亻乍",
+      "radical": "亻",
+      "ar": 0.87,
+      "taper": 1.0,
+      "y_com": 0.444,
+      "ink_ratio": 0.148
+    },
+    "行": {
+      "cat": "lr",
+      "ids": "⿰彳亍",
+      "radical": "行",
+      "ar": 0.875,
+      "taper": 0.721,
+      "y_com": 0.462,
+      "ink_ratio": 0.129
+    },
+    "書": {
+      "cat": "tb",
+      "ids": "⿱聿曰",
+      "radical": "曰",
+      "ar": 1.095,
+      "taper": 0.568,
+      "y_com": 0.455,
+      "ink_ratio": 0.157
+    },
+    "乘": {
+      "cat": "single",
+      "ids": "⿻禾北",
+      "radical": "丿",
+      "ar": 1.1,
+      "taper": 2.081,
+      "y_com": 0.492,
+      "ink_ratio": 0.144
+    },
+    "興": {
+      "cat": "tb",
+      "ids": "⿱⿻臼？八",
+      "radical": "臼",
+      "ar": 1.323,
+      "taper": 1.952,
+      "y_com": 0.448,
+      "ink_ratio": 0.158
+    },
+    "踏": {
+      "cat": "lr",
+      "ids": "⿰足沓",
+      "radical": "足",
+      "ar": 1.121,
+      "taper": 0.818,
+      "y_com": 0.489,
+      "ink_ratio": 0.177
+    },
+    "月": {
+      "cat": "box",
+      "ids": "⿵冂二",
+      "radical": "月",
+      "ar": 0.444,
+      "taper": 1.231,
+      "y_com": 0.475,
+      "ink_ratio": 0.236
+    },
+    "酒": {
+      "cat": "lr",
+      "ids": "⿰氵酉",
+      "radical": "酉",
+      "ar": 1.0,
+      "taper": 0.792,
+      "y_com": 0.484,
+      "ink_ratio": 0.16
+    },
+    "家": {
+      "cat": "tb",
+      "ids": "⿱宀豕",
+      "radical": "宀",
+      "ar": 0.959,
+      "taper": 1.033,
+      "y_com": 0.48,
+      "ink_ratio": 0.147
+    },
+    "不": {
+      "cat": "tb",
+      "ids": "⿱一？",
+      "radical": "一",
+      "ar": 1.042,
+      "taper": 0.622,
+      "y_com": 0.375,
+      "ink_ratio": 0.083
+    },
+    "覺": {
+      "cat": "tb",
+      "ids": "⿱？見",
+      "radical": "見",
+      "ar": 0.845,
+      "taper": 1.127,
+      "y_com": 0.497,
+      "ink_ratio": 0.164
+    },
+    "物": {
+      "cat": "lr",
+      "ids": "⿰牛勿",
+      "radical": "牛",
+      "ar": 0.922,
+      "taper": 1.0,
+      "y_com": 0.479,
+      "ink_ratio": 0.176
+    },
+    "兩": {
+      "cat": "tb",
+      "ids": "⿱一⿻巾⿰入入",
+      "radical": "入",
+      "ar": 0.955,
+      "taper": 0.781,
+      "y_com": 0.519,
+      "ink_ratio": 0.172
+    },
+    "忘": {
+      "cat": "tb",
+      "ids": "⿱亡心",
+      "radical": "心",
+      "ar": 1.167,
+      "taper": 1.5,
+      "y_com": 0.537,
+      "ink_ratio": 0.093
+    },
+    "身": {
+      "cat": "single",
+      "ids": "？",
+      "radical": "身",
+      "ar": 0.717,
+      "taper": 1.647,
+      "y_com": 0.459,
+      "ink_ratio": 0.115
+    },
+    "在": {
+      "cat": "enclosed",
+      "ids": "⿸才土",
+      "radical": "土",
+      "ar": 0.802,
+      "taper": 1.232,
+      "y_com": 0.456,
+      "ink_ratio": 0.116
+    },
+    "一": {
+      "cat": "single",
+      "ids": "？",
+      "radical": "一",
+      "ar": 5.8,
+      "taper": 1.192,
+      "y_com": 0.432,
+      "ink_ratio": 0.183
+    },
+    "帖": {
+      "cat": "lr",
+      "ids": "⿰巾占",
+      "radical": "巾",
+      "ar": 0.812,
+      "taper": 0.952,
+      "y_com": 0.419,
+      "ink_ratio": 0.148
+    },
+    "字": {
+      "cat": "tb",
+      "ids": "⿱宀子",
+      "radical": "子",
+      "ar": 0.986,
+      "taper": 1.377,
+      "y_com": 0.447,
+      "ink_ratio": 0.103
+    },
+    "畫": {
+      "cat": "tb",
+      "ids": "⿱聿⿱田一",
+      "radical": "田",
+      "ar": 1.25,
+      "taper": 0.588,
+      "y_com": 0.448,
+      "ink_ratio": 0.148
+    },
+    "飄": {
+      "cat": "lr",
+      "ids": "⿰票風",
+      "radical": "風",
+      "ar": 1.391,
+      "taper": 1.459,
+      "y_com": 0.498,
+      "ink_ratio": 0.183
+    },
+    "雄": {
+      "cat": "lr",
+      "ids": "⿰厷隹",
+      "radical": "隹",
+      "ar": 1.025,
+      "taper": 1.015,
+      "y_com": 0.403,
+      "ink_ratio": 0.133
+    },
+    "特": {
+      "cat": "lr",
+      "ids": "⿰牛寺",
+      "radical": "牛",
+      "ar": 0.986,
+      "taper": 0.861,
+      "y_com": 0.454,
+      "ink_ratio": 0.153
+    },
+    "以": {
+      "cat": "lr",
+      "ids": "⿰？人",
+      "radical": "人",
+      "ar": 1.522,
+      "taper": 1.429,
+      "y_com": 0.484,
+      "ink_ratio": 0.118
+    },
+    "詩": {
+      "cat": "lr",
+      "ids": "⿰言寺",
+      "radical": "言",
+      "ar": 1.012,
+      "taper": 0.694,
+      "y_com": 0.505,
+      "ink_ratio": 0.111
+    },
+    "也": {
+      "cat": "single",
+      "ids": "⿻？乚",
+      "radical": "乚",
+      "ar": 1.264,
+      "taper": 2.233,
+      "y_com": 0.572,
+      "ink_ratio": 0.124
+    }
+  }
+}

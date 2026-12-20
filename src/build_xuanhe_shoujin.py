@@ -162,7 +162,7 @@ def build_cjk_punctuation(weight_name):
     ])
 
     # Middle dot · (U+00B7) & ・ (U+30FB)
-    glyphs[("periodcentered", 0x00B7)] = make_glyph([polygon_to_path(chisel_dot_poly(500, 398, r * 2.05))])
+    glyphs[("periodcentered", 0x00B7)] = make_glyph([polygon_to_path(chisel_dot_poly(260, 398, r * 2.55))])
     glyphs[("uni30FB", 0x30FB)] = make_glyph([polygon_to_path(chisel_dot_poly(500, 398, r * 2.05))])
 
     # Em dash — (U+2014)
@@ -486,7 +486,7 @@ def build_weight(weight_name, gfx, ids_map, matches_map, ms_fields):
             cmap[cp] = gname
         glyf[gname] = g
         lsb = g.xMin if g.numberOfContours > 0 else 0
-        metrics[gname] = (1000, lsb)
+        metrics[gname] = (520 if gname == "periodcentered" else 1000, lsb)
         if gname.endswith(".vert"):
             base_name = gname[:-5]
             vert_pairs.append((base_name, gname))
@@ -532,9 +532,9 @@ def build_weight(weight_name, gfx, ids_map, matches_map, ms_fields):
     fb.setupNameTable({
         "familyName": family_en,
         "styleName": cfg["style_en"],
-        "uniqueFontIdentifier": f"28.100;XHSJ;{ps_name}",
+        "uniqueFontIdentifier": f"28.200;XHSJ;{ps_name}",
         "fullName": full_en,
-        "version": "Version 28.100",
+        "version": "Version 28.200",
         "psName": ps_name,
         "copyright": "CJK glyphs derived from Make Me a Hanzi / Arphic Public License (1999); Latin from DejaVu Serif (Bitstream Vera / Public Domain).",
         "licenseDescription": "Arphic Public License (1999) + Bitstream Vera / Public Domain",
@@ -554,7 +554,7 @@ def build_weight(weight_name, gfx, ids_map, matches_map, ms_fields):
     )
     fb.setupPost()
     mac_now = int(time.time()) + 2082844800
-    fb.setupHead(unitsPerEm=1000, macStyle=cfg["macStyle"], fontRevision=28.1, created=mac_now, modified=mac_now)
+    fb.setupHead(unitsPerEm=1000, macStyle=cfg["macStyle"], fontRevision=28.2, created=mac_now, modified=mac_now)
 
     font = fb.font
     font["OS/2"].recalcUnicodeRanges(font)

@@ -2384,33 +2384,47 @@ def normalize_path_to_optical_frame(path_obj, n_strokes, cfg):
     target_h = cfg["target_h"]
 
     # Extreme 1D strokes (一, 丨, 二, 三) stay bound by box width/height
+    sx = sy = 1.0
     if min(bw, bh) < 180.0:
         s = min(target_w / bw, target_h / bh)
         s = min(1.06, s)
+        sx = sy = s
     else:
-        s_box = min(target_w / bw, target_h / bh)
-        # V20.0 Optical area harmonization: slender poise for 口/日/目/白/自 + restrain wide-box 四/心 from bloating!
+        # V28.2 Unified Optical Frame: tighten outer box caps & eliminate wide/tall height rollercoaster!
+        eff_tw = min(target_w, 872.0)
+        eff_th = min(target_h, 878.0)
+        s_box = min(eff_tw / bw, eff_th / bh)
         fill_factor = min(bw, bh) / max(bw, bh)  # 1.0 for square, 0.6 for narrow
         if n_strokes <= 2:
-            # V28.1 Open 2-stroke chars (人/入/八/几/了): boost optical presence so they don't look shrunken next to dense neighbors
-            opt_target = 818.0
+            opt_target = 808.0
         elif n_strokes == 3 and fill_factor > 0.78 and max(bw, bh) < 700.0:
-            opt_target = 795.0
+            opt_target = 792.0
         elif n_strokes in (4, 5) and (bw / bh) > 1.05 and fill_factor > 0.68:
-            # Wide short 4-5 stroke chars (四/西/心): keep disciplined width
-            opt_target = 805.0
+            opt_target = 796.0
         elif n_strokes <= 7 and (bw / bh) < 0.68:
-            # Tall slender boxes (白/月/日/目/自/贝/身): preserve authentic Song Huizong slender width without bloating!
-            opt_target = 735.0
-        elif n_strokes >= 8 and fill_factor > 0.80:
-            # Dense full-box chars (国/道/庭/美): slightly restrain outer frame so optical mass matches open chars
-            opt_target = 824.0
+            opt_target = 742.0
         else:
-            opt_target = 846.0 - 22.0 * max(0.0, fill_factor - 0.76) * (1.0 if n_strokes >= 8 else 0.25)
+            # Tight unified optical area target across all normal Hanzi (eliminates 6-7 stroke bloat vs 8+ stroke chars)
+            opt_target = 820.0 - 10.0 * max(0.0, fill_factor - 0.80)
         s_area = opt_target / math.sqrt(bw * bh)
         s = min(s_box, s_area)
         s_max = 1.40 if n_strokes >= 4 else (1.36 if n_strokes == 3 else 1.32)
         s = max(0.74, min(s_max, s))
+        sx = sy = s
+
+        # Gentle anisotropic optical height harmonization (±9% max ratio) so wide chars (香/徑/依/露/銀/忘)
+        # don't look noticeably shorter than tall neighbors (帖/幅/絹/的/扣) in continuous text!
+        if n_strokes >= 4 and min(bw, bh) >= 240.0:
+            out_w = bw * sx
+            out_h = bh * sy
+            if out_h < 788.0:
+                boost_y = min(1.09, 788.0 / max(1.0, out_h))
+                sy *= boost_y
+                if out_w > 856.0:
+                    sx *= max(0.95, 856.0 / out_w)
+            elif out_h > 868.0:
+                shrink_y = max(0.92, 868.0 / out_h)
+                sy *= shrink_y
 
     # V13.0 Optical Centroid Alignment (fixes left/right gravity drift on asymmetric glyphs!)
     cx_box, cy_box = 0.5 * (x0 + x1), 0.5 * (y0 + y1)
@@ -2440,15 +2454,15 @@ def normalize_path_to_optical_frame(path_obj, n_strokes, cfg):
         cx = cx_box
     cy = cy_box
     target_cy = 404.0
-    tx = 500.0 - cx * s
-    ty = target_cy - cy * s
+    tx = 500.0 - cx * sx
+    ty = target_cy - cy * sy
 
     rec = RecordingPen()
     path_obj.draw(rec)
     out = pathops.Path()
     pen = out.getPen()
     for verb, pts in rec.value:
-        tpts = tuple((pt[0] * s + tx, pt[1] * s + ty) for pt in pts)
+        tpts = tuple((pt[0] * sx + tx, pt[1] * sy + ty) for pt in pts)
         getattr(pen, verb)(*tpts)
     return out
 
@@ -2782,30 +2796,30 @@ _REAL_RADICAL_WEIGHT_ERODE = {
 # Per-radical optical weight calibration (erode_px on 4x SDF grid, protecting thin hairlines!)
 # Positive = slim heavy brush pools to match font's unified iron-wire optical grayness
 _REAL_RADICAL_BASE_ERODE = {
-    "口_right":  6.8,   # 君's 口 -> razor-crisp iron-wire matching 如/和 perfectly
-    "口_left":   5.2,   # 吟's 口 -> crisp open counter matching 唱/吟 right half
-    "羽_top":    4.8,   # 翠's 羽 -> airy crisp weight matching 習/白 bottom half
-    "酉_left":   4.4,   # 醉's 酉 -> exact left-right parity with 星 in 醒!
-    "釒_left":   3.6,   # 錦's 釒 -> exact left-right parity with 艮 in 銀!
-    "糹_left":   3.4,   # 紅's 糹 -> exact left-right parity with 泉 in 線!
-    "歹_left":   3.4,   # 殊's 歹 -> exact left-right parity with 戔 in 殘!
-    "巾_left":   3.2,   # 帖's 巾 -> exact left-right parity with 占 in 帖!
-    "女_left":   3.2,   # 嫩's 女 -> slender parity in 如/好!
-    "禾_left":   3.0,   # 和's 禾 -> slender parity in 和/秋!
-    "王_left":   2.8,   # 理's 王 -> slender parity in 珠/珍!
-    "足_left":   2.6,   # 踏's 足 -> crisp parity in 跑/路!
-    "白_left":   2.4,   # 白 -> crisp parity in 的!
-    "亻_left":   2.0,   # 化's 亻 -> slender parity in 你/他!
-    "艹_top":    1.8,   # 荷's 艹 -> airy parity in 花/草!
-    "宀_top":    1.4,   # 家's 宀 -> crisp parity in 安/定!
-    "木_left":   1.4,   # 枝's 木 -> taut iron-wire parity in 林/松!
-    "言_left":   1.6,   # 詩's 言 -> crisp parity in 語/說!
-    "彳_left":   1.2,   # 行's 彳 -> crisp parity in 待/行!
-    "扌_left":   1.2,   # 拂's 扌 -> crisp parity in 打/持!
-    "心_bottom": 1.2,   # 忘's 心 -> poised dots in 思/意!
-    "氵_left":   1.0,   # 浴's 氵 -> crisp water in 江/河!
-    "人_top":    0.5,   # 金's 人 -> soaring roof in 全/合!
-    "辶_outer":  0.8,   # 造's 辶 -> iconic sweeping boat in 道/逢/過/遠!
+    "口_right":  9.6,   # 君's 口 -> bitmap-calibrated iron-wire matching 如/扣/和 (was 1.13x)
+    "口_left":   4.6,   # 吟's 口 -> crisp open counter matching 味/唱/吟 right half
+    "羽_top":    4.8,
+    "酉_left":   4.8,   # 醉's 酉 -> exact left-right parity with 星 in 醒
+    "釒_left":   3.6,
+    "糹_left":   6.4,   # 紅's 糹 -> bitmap-calibrated parity with right half (was 1.13x)
+    "歹_left":   3.4,
+    "巾_left":   4.5,   # 帖's 巾 -> bitmap-calibrated parity with 占/長/畐 (was 1.05x)
+    "女_left":   3.4,   # 嫩's 女 -> slender parity in 如/好/妙
+    "禾_left":   4.4,   # 和's 禾 -> bitmap-calibrated parity in 秋/科/程 (was 1.08x)
+    "王_left":   5.7,   # 理's 王 -> bitmap-calibrated parity in 珠/珍/理 (was 1.21x)
+    "足_left":   3.8,   # 踏's 足 -> bitmap-calibrated parity in 路/距/跳 (was 1.07x)
+    "白_left":   2.4,
+    "亻_left":   2.6,   # 化's 亻 -> bitmap-calibrated parity in 依/休/作 (was 1.04x)
+    "艹_top":    3.4,   # 荷's 艹 -> bitmap-calibrated parity in 芳/花/草 (was 1.08x)
+    "宀_top":    2.8,   # 家's 宀 -> bitmap-calibrated parity in 宣/安/定 (was 1.06x)
+    "木_left":   3.8,   # 枝's 木 -> bitmap-calibrated parity in 林/松/柳 (was 1.13x)
+    "言_left":   3.0,   # 詩's 言 -> bitmap-calibrated parity in 語/詩/謝 (was 1.06x)
+    "彳_left":   1.2,   # 行's 彳 -> crisp parity in 徑/徐/待
+    "扌_left":   3.2,   # 拂's 扌 -> bitmap-calibrated parity in 扣/打/持 (was 1.09x)
+    "心_bottom": 1.2,
+    "氵_left":   1.0,   # 浴's 氵 -> crisp water in 江/河/波
+    "人_top":    0.5,
+    "辶_outer":  2.8,   # 造's 辶 -> bitmap-calibrated sweeping boat in 道/遠/迷 (was 1.10x)
 }
 
 def _chaikin_closed(pts):
@@ -2920,13 +2934,13 @@ def _build_real_radical_path(norm_contours, nat_ar, target_bbox, role, other_bbo
     # Gentle negative-space guard against adjacent component collision
     if other_bbox is not None:
         ox0, oy0, ox1, oy1 = other_bbox
-        if role == "left" and bx1 > ox0 - 12.0:
-            shift = min(28.0, bx1 - (ox0 - 12.0))
+        if role == "left" and bx1 > ox0 - 18.0:
+            shift = min(34.0, bx1 - (ox0 - 18.0))
             bx1 -= shift * 0.65
             bx0 -= shift * 0.35
             bw = max(45.0, bx1 - bx0)
-        elif role == "right" and bx0 < ox1 + 12.0:
-            shift = min(28.0, (ox1 + 12.0) - bx0)
+        elif role == "right" and bx0 < ox1 + 18.0:
+            shift = min(34.0, (ox1 + 18.0) - bx0)
             bx0 += shift * 0.65
             bx1 += shift * 0.35
             bw = max(45.0, bx1 - bx0)
@@ -2992,7 +3006,7 @@ def build_shoujin_glyph(raw_medians, ids_str, weight_name="Regular", alt_seed=0,
         if rad_bank:
             tree = _build_component_tree(ids_str, matches, n_strokes)
             for nd in tree.iter_nodes():
-                if not nd.is_leaf():
+                if not nd.is_leaf() or len(nd.path) != 1:
                     continue
                 if len(nd.stroke_indices) < 2 or len(nd.stroke_indices) >= n_strokes:
                     continue
@@ -3008,17 +3022,8 @@ def build_shoujin_glyph(raw_medians, ids_str, weight_name="Regular", alt_seed=0,
                     graft_nodes.append((rkey, nd.role, list(nd.stroke_indices)))
                     grafted_stroke_set.update(nd.stroke_indices)
 
-    # Harmonize companion procedural stroke ink-richness when grafted with real Song Huizong radicals
-    if graft_nodes:
-        eff_cfg = dict(eff_cfg)
-        if weight_name in ("Bold", "Display"):
-            eff_cfg["shaft_r"] = eff_cfg["shaft_r"] * 1.05
-            eff_cfg["accent_r"] = eff_cfg["accent_r"] * 1.10
-            eff_cfg["dot_r"] = eff_cfg["dot_r"] * 1.08
-        else:
-            eff_cfg["shaft_r"] = eff_cfg["shaft_r"] * 1.05
-            eff_cfg["accent_r"] = eff_cfg["accent_r"] * 1.10
-            eff_cfg["dot_r"] = eff_cfg["dot_r"] * 1.08
+    # V28.2 Keep companion procedural stroke thickness 100% identical to non-grafted glyphs (no artificial thickening!)
+    # Real radicals are instead bitmap-calibrated via _REAL_RADICAL_BASE_ERODE to match the unified font grayness.
 
     # Pre-build real-radical grafted paths once per glyph
     grafted_paths = []
@@ -3106,7 +3111,7 @@ def build_shoujin_glyph(raw_medians, ids_str, weight_name="Regular", alt_seed=0,
             ratio = target_ink / cur_ink
             if ratio < 0.94 or ratio > 1.06:
                 lo_adj = 0.58 if n_strokes >= 14 else 0.68
-                hi_adj = 1.12 if n_strokes <= 3 else 1.24
+                hi_adj = 1.18 if n_strokes <= 3 else 1.24
                 ds_adj = max(lo_adj, min(hi_adj, d_scale * (ratio ** 0.66)))
                 if abs(ds_adj - d_scale) > 0.02:
                     merged2 = _synth_and_norm(ds_adj)
